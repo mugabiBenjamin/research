@@ -7,7 +7,7 @@ This guide covers setting up a productive, visually rich terminal environment on
 Terminator replaces the default Ubuntu terminal (Ptyxis) and supports split panes.
 
 ```bash
-sudo apt install terminator
+sudo apt install terminator -y
 ```
 
 Set it as the default terminal:
@@ -33,7 +33,7 @@ zsh --version
 If not installed:
 
 ```bash
-sudo apt install zsh
+sudo apt install zsh -y
 ```
 
 Set Zsh as your default shell:
